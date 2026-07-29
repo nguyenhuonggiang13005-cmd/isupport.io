@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="assets/css/potterhead.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="shortcut icon" href="./assets/img/favicon.ico" type="image/x-icon">
+    <title>iLEAD 2026: THE MAGIC AWAKENS[cite: 3]</title>
+
+    <!-- CSS bổ sung cho các layout cuộn dọc/ngang mới -->
+    <style>
+        /* Ẩn thanh cuộn cho đẹp */
+        .hide-scroll::-webkit-scrollbar { display: none; }
+        .hide-scroll { -ms-overflow-style: none; scrollbar-width: none; }
+        
+        /* Layout cuộn sự kiện dọc */
+        .events-layout {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 500px;
+            margin: 50px 0;
+            overflow: hidden;
+        }
+        .scroll-column {
+            width: 25%;
+            height: 100%;
+            overflow-y: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        .scroll-column img {
+            width: 100%;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.5);
+        }
+        .events-text {
+            width: 40%;
+            text-align: center;
+        }
+        
+        /* Layout cuộn ngang Ban Chủ Nhiệm */
+        .board-carousel {
+            display: flex;
+            gap: 20px;
+            overflow-x: auto;
+            padding: 20px 0;
+            scroll-snap-type: x mandatory;
+        }
+        .board-card {
+            min-width: 250px;
+            background-color: #1a1a1a;
+            border: 1px solid #c8a061; /* Màu vàng đồng */
+            border-radius: 12px;
+            padding: 20px;
+            text-align: center;
+            scroll-snap-align: center;
+        }
+        .board-card img {
+            width: 100%;
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+        .board-card h3 { color: #fff; margin-bottom: 5px; }
+        .board-card p { color: #c8a061; font-weight: 600; }
+    </style>
+</head>
+<body>
+    <header class="container-nav">
+        <div class="header-ph">
+            <nav class="navbar">
+                <div class="logo-ph">
+                    <img src="./assets/img/potterhead.webp" alt="Logo Potterhead" height="30px"/>
+                </div>
+                <button class="btn-menu">
+                    <img class="icon-menu" src="./assets/img/icon-menu.webp" alt="Ícone menu" width="20px" />
+                </button>
+            </nav>
+            <div class="menu-mobile hidden">
+                <ul class="index-mobile">
+                    <li class="menu-list"><a class="topicos-menu" href="#ancora-inicio">ISUPPORT</a></li>
+                    <li class="menu-list"><a class="topicos-menu" href="#ancora-ilead">ILEAD 2026</a></li>
+                    <li class="menu-list"><a class="topicos-menu" href="#ancora-departments">House Responsibilities</a></li>
+                    <li class="menu-list"><a class="topicos-menu" href="#ancora-convite">Platform 9¾</a></li>  
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-ph">
+        <div class="hero-ph">
+            <img src="./assets/img/hero-img.webp" alt="Castelo Hogwarts" width="350px"/>
+        </div>
+        
+        <div class="container">
+            <!-- 1. GIỚI THIỆU CLB ISUPPORT -->
+            <div id="ancora-inicio" class="sections-hogwarts school">
+                <div class="section-text">
+                    <h1>iSUPPORT CLUB</h1>
+                    <p>Founded in September 2014, the Learning Support and Soft Skills Development Club (iSupport) is a student organization operating under the Youth Union of VNU International School – Vietnam National University, Hanoi (VNU-IS). Guided by the motto "iSupport – We Support" (Together We Create the Values), iSupport is committed to connecting, supporting, and empowering students throughout their university journey. As a trusted companion, the club provides opportunities for students to develop both academically and personally through a wide range of meaningful activities and projects. Over the years, iSupport has successfully organized numerous flagship events, including iLEAD – Leadership Awakening Competition, iWit – Debate Competition, ISPEAK – English Public Speaking Competition, TEDxVNUIS, the "Be a Warrior – Beating the Procrastination Monster" Workshop (You in Success Series), the "The Master Mind – Mental Power Development" Talk Show (You in Success Series), ISTARTUP – VNUIS Student Startup Innovation Competition 2025, VBCC – VNUIS Business Case Competition 2025, the "The Voice – The Aura: Power Your Voice" Workshop, FDB Talent 2026, and many other impactful projects and events.</p>
+                </div>
+                <div class="section-img">
+                    <img src="./assets/img/brasao-hogwarts.webp" alt="Brasão Hogwarts" width="175px"/>
+                </div>
+            </div>
+
+            <!-- 2. SỰ KIỆN NỔI BẬT (Ảnh 2 bên cuộn dọc, chữ ở giữa) -->
+            <div class="events-layout">
+                <!-- Cột ảnh trái -->
+                <div class="scroll-column hide-scroll">
+                    <img src="./assets/img/filme01.webp" alt="Event" loading="lazy" />
+                    <img src="./assets/img/filme02.webp" alt="Event" loading="lazy" />
+                    <img src="./assets/img/filme03.webp" alt="Event" loading="lazy" />
+                </div>
+                <!-- Nội dung giữa -->
+                <div class="section-text events-text">
+                    <h1 style="color: #c8a061;">iSupport Events in 2024 - 2026</h1>
+                    <p>iSupport has successfully organized numerous outstanding events, including iLEAD, iWit, ISPEAK, TEDxVNUIS, ISTARTUP 2025, VBCC 2025, The Voice, and FDB Talent 2026[cite: 3].</p>
+                </div>
+                <!-- Cột ảnh phải -->
+                <div class="scroll-column hide-scroll">
+                    <img src="./assets/img/filme04.webp" alt="Event" loading="lazy" />
+                    <img src="./assets/img/filme05.webp" alt="Event" loading="lazy" />
+                    <img src="./assets/img/filme06.webp" alt="Event" loading="lazy" />
+                </div>
+            </div>
+
+            <!-- 3. BAN CHỦ NHIỆM (Carousel lướt ngang) -->
+            <div class="sections-hogwarts" style="display: block; margin: 80px 0;">
+                <div class="section-text" style="text-align: center; margin-bottom: 30px;">
+                    <h1>The Wizarding Council</h1>
+                    <p>Meet the witches and wizards who guide iSupport with vision, dedication, and leadership. Just like the Headmaster and the Heads of Houses at Hogwarts, the Executive Board leads every journey, inspires every member, and brings every magical idea to life</p>
+                </div>
+                <div class="board-carousel hide-scroll">
+                    <div class="board-card">
+                        <img src="./assets/img/alunos.webp" alt="Phạm Như Đạt" loading="lazy" />
+                        <h3>Phạm Như Đạt</h3>
+                        <p>President</p>
+                    </div>
+                    <div class="board-card">
+                        <img src="./assets/img/alunos.webp" alt="Nguyễn Thị Hương Giang" loading="lazy" />
+                        <h3>Nguyen Thi Hương Giang</h3>
+                        <p>Vice President</p>
+                    </div>
+                    <div class="board-card">
+                        <img src="./assets/img/alunos.webp" alt="Lương Đỗ Đình Thắng" loading="lazy" />
+                        <h3>Luong Do Dinh Thang</h3>
+                        <p>Vice President</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4. ILEAD 2026 (Ảnh 1 bên, chữ 1 bên) -->
+            <div id="ancora-ilead" class="sections-hogwarts students">
+                <div class="section-text">
+                    <h1>iLEAD 2026: THE MAGIC AWAKENS</h1>
+                    <p>"I solemnly swear that I am ready to LEAD."</p>
+                    <p>Much like young witches and wizards embarking on their journey at Hogwarts, iLEAD 2026 – The Magic Awakens invites students to awaken their hidden potential and discover the leader within. Through a series of exciting challenges, participants will have the opportunity to create and develop their own innovative projects, transforming bold ideas into real-world initiatives implemented at VNU International School.
+Throughout the competition, aspiring wizards will master a diverse range of "magical disciplines" essential to event management, including research, design, content creation, external relations, project planning, and financial management. Beyond practical experience, iLEAD 2026 also offers a series of interactive workshops where participants can sharpen their creativity, teamwork, leadership, and presentation skills - equipping them with the confidence and abilities needed to lead every magical adventure that lies ahead.
+</p>
+                </div>
+                <div class="section-img">
+                    <img src="./assets/img/selector-hat.webp" alt="iLEAD 2026" width="200px"/>
+                </div>
+            </div>
+
+  <!-- 5. HOUSE RESPONSIBILITIES (Departments - Layout Spotlight) -->
+            <div id="ancora-departments" class="sections-hogwarts" style="width: 100%;">
+                <div class="section-text subtitle-library" style="text-align: center; width: 100%; margin-bottom: 20px;">
+                    <h1 style="font-size: 2rem; color: white;">House Responsibilities</h1>
+                    <p style="color: #c8a061;">Discover the departments and find where you belong in iSupport[cite: 3].</p>
+                </div>
+
+                <div class="house-spotlight-section">
+                    <!-- 1. GRYFFINDOR -->
+                    <div class="house-spotlight-item">
+                        <div class="house-img-box">
+                            <img src="./assets/img/houses.webp" alt="Gryffindor Communications" loading="lazy" />
+                        </div>
+                        <div class="house-content-box">
+                            <span class="house-subtitle">FEATURE SPOTLIGHT</span>
+                            <h2>Gryffindor – Communications</h2>
+                            <p><strong>Traits:</strong> Brave, pioneering, energetic, and always the center of attention[cite: 3].</p>
+                            <p><strong>Responsibilities:</strong> Develop communication plans, write content for the iSupport Fanpage, and support social media seeding campaigns[cite: 3].</p>
+                            <a href="#" class="house-btn">READ FEATURE</a>
+                        </div>
+                    </div>
+
+                    <!-- 2. RAVENCLAW -->
+                    <div class="house-spotlight-item">
+                        <div class="house-img-box">
+                            <img src="./assets/img/houses.webp" alt="Ravenclaw R&D" loading="lazy" />
+                        </div>
+                        <div class="house-content-box">
+                            <span class="house-subtitle">FEATURE SPOTLIGHT</span>
+                            <h2>Ravenclaw – Research & Development</h2>
+                            <p><strong>Traits:</strong> Wise, analytical, and passionate about discovering new knowledge[cite: 3].</p>
+                            <p><strong>Responsibilities:</strong> Generate event concepts, conduct surveys, propose speakers, write MC scripts, and prepare organizational documents[cite: 3].</p>
+                            <a href="#" class="house-btn">READ FEATURE</a>
+                        </div>
+                    </div>
+
+                    <!-- 3. SLYTHERIN -->
+                    <div class="house-spotlight-item">
+                        <div class="house-img-box">
+                            <img src="./assets/img/houses.webp" alt="Slytherin External Relations" loading="lazy" />
+                        </div>
+                        <div class="house-content-box">
+                            <span class="house-subtitle">FEATURE SPOTLIGHT</span>
+                            <h2>Slytherin – External Relations</h2>
+                            <p><strong>Traits:</strong> Ambitious, strategic, persuasive, and excellent negotiators[cite: 3].</p>
+                            <p><strong>Responsibilities:</strong> Seek sponsorships, collaborate with partners/speakers, prepare proposals, and maintain relationships with organizations[cite: 3].</p>
+                            <a href="#" class="house-btn">READ FEATURE</a>
+                        </div>
+                    </div>
+
+                    <!-- 4. HUFFLEPUFF -->
+                    <div class="house-spotlight-item">
+                        <div class="house-img-box">
+                            <img src="./assets/img/houses.webp" alt="Hufflepuff Internal Affairs & Logistics" loading="lazy" />
+                        </div>
+                        <div class="house-content-box">
+                            <span class="house-subtitle">FEATURE SPOTLIGHT</span>
+                            <h2>Hufflepuff – Internal Affairs & Logistics</h2>
+                            <p><strong>Traits:</strong> Dedicated, thoughtful, dependable, and the club's strongest support system[cite: 3].</p>
+                            <p><strong>Responsibilities:</strong> Manage event logistics, handle club finances, organize internal teambuilding, and monitor member participation[cite: 3].</p>
+                            <a href="#" class="house-btn">READ FEATURE</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- 6. FORM ĐĂNG KÝ (Platform 9 3/4) -->
+            <div id="ancora-convite" class="sections-hogwarts convite">
+                <div class="section-text text-cvt">
+                    <h1>Platform</h1>
+                    <p>"The Hogwarts Express is about to depart. Are you ready to walk through the brick wall and enter our magical world?"[cite: 3]</p> 
+                    <span>Scan the QR code with your wand to receive your boarding pass![cite: 3]</span>
+                    <input class="visitante" type="text" placeholder="Họ và tên" />
+                    <input class="amigo" type="text" placeholder="Mã sinh viên" />
+                    <input class="telefone" type="number" placeholder="Số điện thoại" />
+                    <a href="">
+                        <button class="btn-ph btn-cv">Register Now!</button>
+                    </a>
+                </div>
+                <div class="section-img">
+                    <img src="./assets/img/convite.webp" alt="Coruja enviando carta" loading="lazy" width="175px" />
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer class="footer-ph container">
+        <div class="footnote">
+            <p>Bản quyền thuộc về iSupport - VNUIS</p>           
+        </div>
+    </footer>
+    <script src="./assets/js/potterhead.js"></script>
+</body>
+</html>
